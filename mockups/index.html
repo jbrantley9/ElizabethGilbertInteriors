@@ -14,24 +14,23 @@
   <p class="mock-note">Design mock-up for review. Photos are stand-ins and the reviews are samples. <a href="project.html">See a project page</a></p>
 
   <main>
-    <!-- HEADER on ivory, wordmark large and dark -->
-    <header class="site-header solid lead" id="hdr">
-      <div class="wrap head-in">
-        <nav class="nav" aria-label="Main left">
-          <a href="#work">Portfolio</a>
-          <a href="#services">Services</a>
-        </nav>
-        <a class="wordmark" href="index.html"><b>Elizabeth Gilbert</b><span>Interiors</span></a>
-        <nav class="nav nav-r" aria-label="Main right">
-          <a href="#about">About</a>
-          <a href="#contact">Book a consultation</a>
-        </nav>
-        <button class="menu-btn" aria-expanded="false" aria-controls="hdr">Menu</button>
-      </div>
-    </header>
-
-    <!-- HERO: headline on ivory, then one big photograph -->
-    <section class="hero2" aria-label="Welcome">
+    <!-- HERO: full-screen kitchen photo, header and headline over it -->
+    <section class="hero" aria-label="Welcome">
+      <img src="https://images.unsplash.com/photo-1769326541248-5e09a8ace25b?auto=format&fit=crop&w=2400&q=80" alt="A warm cream kitchen with brushed gold hardware, a marble slab backsplash and a walnut island" fetchpriority="high">
+      <header class="site-header lead-over" id="hdr">
+        <div class="wrap head-in">
+          <nav class="nav" aria-label="Main left">
+            <a href="#work">Portfolio</a>
+            <a href="#services">Services</a>
+          </nav>
+          <a class="wordmark" href="index.html"><b>Elizabeth Gilbert</b><span>Interiors</span></a>
+          <nav class="nav nav-r" aria-label="Main right">
+            <a href="#about">About</a>
+            <a href="#contact">Book a consultation</a>
+          </nav>
+          <button class="menu-btn" aria-expanded="false" aria-controls="hdr">Menu</button>
+        </div>
+      </header>
       <div class="wrap hero-copy">
         <h1>Homes that feel collected, warm and entirely yours.</h1>
         <div class="hero-side">
@@ -39,7 +38,6 @@
           <a class="textlink" href="#work">View the portfolio</a>
         </div>
       </div>
-      <figure class="hero-photo"><img src="https://images.unsplash.com/photo-1649083048337-4aeb6dda80bb?auto=format&fit=crop&w=2400&q=80" alt="An open living room and kitchen with white oak floors, a cedar beam and brass pendants" fetchpriority="high"></figure>
     </section>
 
     <!-- INTRO STATEMENT -->
@@ -81,14 +79,14 @@
         <div class="board-copy">
           <p class="label">The design board</p>
           <h2 id="board-h">Every room starts on a sample tray.</h2>
-          <p>Before anything is ordered, the paint, wood and metal sit side by side so you can see the whole room at once. These are pulled from the room above.</p>
+          <p>Before anything is ordered, the paint, stone, wood and metal sit side by side so you can see the whole room at once. These are pulled from the kitchen above.</p>
         </div>
         <div class="tray">
-          <div class="chip c-photo" style="--img:url('https://images.unsplash.com/photo-1649083048337-4aeb6dda80bb?auto=format&fit=crop&w=1000&q=70')"><div class="fill"></div></div>
-          <div class="chip c-a" style="--c:#efebe3"><div class="fill"></div><small>SW Snowbound · walls</small></div>
-          <div class="chip c-b" style="--img:url('https://images.unsplash.com/photo-1649083048337-4aeb6dda80bb?auto=format&fit=crop&w=3000&q=80');--sz:900%;--pos:50% 98%"><div class="fill"></div><small>White oak</small></div>
-          <div class="chip c-d" style="--img:url('https://images.unsplash.com/photo-1649083048337-4aeb6dda80bb?auto=format&fit=crop&w=3000&q=80');--sz:700%;--pos:44% 4%"><div class="fill"></div><small>Cedar beam</small></div>
-          <div class="chip c-c" style="--c:#a7865a;--img:linear-gradient(135deg,#c9a66b,#8c6a3d 55%,#b8955c)"><div class="fill"></div><small>Aged brass</small></div>
+          <div class="chip c-photo" style="--img:url('https://images.unsplash.com/photo-1769326541248-5e09a8ace25b?auto=format&fit=crop&w=1000&q=70')"><div class="fill"></div></div>
+          <div class="chip c-a" style="--c:#e6dccd"><div class="fill"></div><small>Warm cream · cabinets</small></div>
+          <div class="chip c-b" style="--img:url('https://images.unsplash.com/photo-1769326541248-5e09a8ace25b?auto=format&fit=crop&w=3000&q=80');--sz:1000%;--pos:52% 80%"><div class="fill"></div><small>Walnut island</small></div>
+          <div class="chip c-d" style="--img:url('https://images.unsplash.com/photo-1769326541248-5e09a8ace25b?auto=format&fit=crop&w=3000&q=80');--sz:600%;--pos:50% 52%"><div class="fill"></div><small>Quartzite slab</small></div>
+          <div class="chip c-c" style="--c:#a7865a;--img:linear-gradient(135deg,#c9a66b,#8c6a3d 55%,#b8955c)"><div class="fill"></div><small>Brushed gold</small></div>
         </div>
       </div>
     </section>
