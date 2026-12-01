@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock-up · Elizabeth Gilbert Interiors</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+  <p class="mock-note">Design mock-up for review. Photos are stand-ins and the reviews are samples. <a href="project.html">See a project page</a></p>
+
+  <main>
+    <!-- HERO: one big photograph, wordmark centered over it -->
+    <section class="hero" aria-label="Welcome">
+      <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=2400&q=80" alt="A warm living room with a fireplace, wood beams and soft white walls" fetchpriority="high">
+      <header class="site-header" id="hdr">
+        <div class="wrap head-in">
+          <nav class="nav" aria-label="Main left">
+            <a href="#work">Portfolio</a>
+            <a href="#services">Services</a>
+          </nav>
+          <a class="wordmark" href="index.html"><b>Elizabeth Gilbert</b><span>Interiors</span></a>
+          <nav class="nav nav-r" aria-label="Main right">
+            <a href="#about">About</a>
+            <a href="#contact">Book a consultation</a>
+          </nav>
+          <button class="menu-btn" aria-expanded="false" aria-controls="hdr">Menu</button>
+        </div>
+      </header>
+      <div class="wrap hero-copy">
+        <h1>Homes that feel collected, warm and entirely yours.</h1>
+        <div class="hero-side">
+          <p>Interior design for kitchens, baths and whole-home remodels across Milton, Alpharetta, Roswell and Canton.</p>
+          <a class="textlink" href="#work">View the portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO STATEMENT -->
+    <section class="intro wrap">
+      <p class="label">The studio</p>
+      <p class="big">I choose every finish, fixture and color in your remodel so the whole house reads as one considered idea, not a string of separate decisions.</p>
+      <a class="btn" href="#contact">Book a consultation</a>
+    </section>
+
+    <!-- FEATURED WORK -->
+    <section class="projects wrap" id="work">
+      <div class="sec-head">
+        <h2>Selected work</h2>
+        <a class="textlink" href="project.html">All projects</a>
+      </div>
+      <div class="p-grid">
+        <a class="proj p1" href="project.html">
+          <figure><img src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?auto=format&fit=crop&w=1400&h=1750&q=80" alt="A white shaker kitchen with brass hardware" loading="lazy"></figure>
+          <div class="meta"><h3>The Milton Kitchen</h3><span class="label">Remodel</span></div>
+        </a>
+        <a class="proj p2" href="project.html">
+          <figure><img src="https://images.unsplash.com/photo-1604769319166-010643ace337?auto=format&fit=crop&w=1000&h=1333&q=80" alt="A bathroom with a stained wood vanity" loading="lazy"></figure>
+          <div class="meta"><h3>Alpharetta Pool Bath</h3><span class="label">Remodel</span></div>
+        </a>
+        <a class="proj p3" href="project.html">
+          <figure><img src="https://images.unsplash.com/photo-1600489000300-e590b381ce48?auto=format&fit=crop&w=1200&h=1200&q=80" alt="A dining room with a wood table under a statement light" loading="lazy"></figure>
+          <div class="meta"><h3>Milton Dining Room</h3><span class="label">Lighting</span></div>
+        </a>
+        <a class="proj p4" href="project.html">
+          <figure><img src="https://images.unsplash.com/photo-1761013320045-d29e4f10bcbc?auto=format&fit=crop&w=1500&h=1200&q=80" alt="A white farmhouse exterior with a green front door" loading="lazy"></figure>
+          <div class="meta"><h3>Canton Farmhouse</h3><span class="label">Exterior color</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- DESIGN BOARD: materials from the hero room, laid out like a sample tray -->
+    <section class="board" aria-labelledby="board-h">
+      <div class="wrap board-in">
+        <div class="board-copy">
+          <p class="label">The design board</p>
+          <h2 id="board-h">Every room starts on a sample tray.</h2>
+          <p>Before anything is ordered, the paint, wood, stone and metal sit side by side so you can see the whole room at once. These are pulled from the living room above.</p>
+        </div>
+        <div class="tray">
+          <div class="chip c-photo" style="--img:url('https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1000&q=70')"><div class="fill"></div></div>
+          <div class="chip c-a" style="--c:#efebe3"><div class="fill"></div><small>SW Snowbound · walls</small></div>
+          <div class="chip c-b" style="--img:url('https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=3000&q=80');--sz:1400%;--pos:49.3% 100%"><div class="fill"></div><small>Walnut</small></div>
+          <div class="chip c-d" style="--img:url('https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=3000&q=80');--sz:1100%;--pos:64% 15.7%"><div class="fill"></div><small>Reclaimed beams</small></div>
+          <div class="chip c-c" style="--c:#a7865a;--img:linear-gradient(135deg,#c9a66b,#8c6a3d 55%,#b8955c)"><div class="fill"></div><small>Aged brass</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services wrap" id="services">
+      <div class="svc-in">
+        <figure class="svc-pic" aria-hidden="true">
+          <img class="on" data-i="0" src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=1200&h=1500&q=80" alt="">
+          <img data-i="1" src="https://images.unsplash.com/photo-1784887830054-ea5fbe193e7c?auto=format&fit=crop&w=1200&h=1500&q=80" alt="">
+          <img data-i="2" src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=1200&h=1500&q=80" alt="">
+        </figure>
+        <div>
+          <p class="label">Services</p>
+          <ol class="svc-list">
+            <li class="svc on" data-i="0">
+              <span class="n">i.</span>
+              <h3>Remodel design</h3>
+              <p>Kitchens, baths and whole-home interiors. Tile, stone, cabinetry color and hardware, plumbing finishes and lighting, chosen together and handed to your contractor as one clear selections list.</p>
+            </li>
+            <li class="svc" data-i="1">
+              <span class="n">ii.</span>
+              <h3>Paint consultation</h3>
+              <p>An in-home walkthrough that studies the light in every room, then a whole-house palette for walls, trim, cabinets, doors and exterior, with exact colors and sheens.</p>
+            </li>
+            <li class="svc" data-i="2">
+              <span class="n">iii.</span>
+              <h3>Ready-to-sell refresh</h3>
+              <p>Before you list: which light fixtures to change, which rooms to repaint and, just as important, what to leave alone, so the home photographs and shows beautifully.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE (sample) -->
+    <section class="quote" aria-label="Client words">
+      <img src="https://images.unsplash.com/photo-1649083048337-4aeb6dda80bb?auto=format&fit=crop&w=2400&q=75" alt="" loading="lazy">
+      <blockquote>
+        <p>&ldquo;We had a contractor but no vision. Elizabeth chose every finish in our kitchen, from the tile to the brass pulls, and friends ask who our designer was every time they visit.&rdquo;</p>
+        <footer><span class="label">Sample review · Milton</span></footer>
+      </blockquote>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process wrap" aria-labelledby="proc-h">
+      <div class="sec-head">
+        <h2 id="proc-h">How we work together</h2>
+        <a class="textlink" href="#contact">Start with a consultation</a>
+      </div>
+      <ol class="steps">
+        <li><span class="k">One</span><h3>Conversation</h3><p>A short call about your home, your timing and the feeling you want.</p></li>
+        <li><span class="k">Two</span><h3>In your home</h3><p>We walk the space together, study the light and talk about how you live.</p></li>
+        <li><span class="k">Three</span><h3>The design board</h3><p>Finishes, fixtures and colors presented side by side, with sources for every piece.</p></li>
+        <li><span class="k">Four</span><h3>Brought to life</h3><p>I stay close through the build so the finished room matches the plan.</p></li>
+      </ol>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-in">
+        <figure class="about-pic"><img src="../images/elizabeth.jpg" alt="Elizabeth Gilbert at home with her family"></figure>
+        <div class="about-copy">
+          <p class="label">About Elizabeth</p>
+          <h2>A beautiful home is a lot of small decisions that agree.</h2>
+          <p>The warmth of a stained vanity beside brass sconces. A white kitchen that feels soft instead of stark. A front door color that welcomes you home.</p>
+          <p>My work leans warm, classic and transitional, and it is always personal. I design for families who want their house to feel finished and lived in, never like a showroom.</p>
+          <p class="sig">Elizabeth</p>
+          <a class="btn" href="#contact">Work with me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section class="areas">
+      <div class="wrap areas-in">
+        <p class="label">Serving North Atlanta</p>
+        <ul><li>Milton</li><li>Alpharetta</li><li>Roswell</li><li>Canton</li></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact wrap" id="contact">
+      <div class="contact-in">
+        <div class="contact-copy">
+          <p class="label">Inquire</p>
+          <h2>Book a consultation</h2>
+          <p>Tell me a little about your home and your project. I'll reply to set up a time to talk.</p>
+          <div class="details">
+            <div><p class="label">Email</p><a href="mailto:hello@elizabethgilbertinteriors.com">hello@elizabethgilbertinteriors.com</a></div>
+            <div><p class="label">Phone</p><a href="tel:+16785550142">(678) 555-0142</a></div>
+          </div>
+        </div>
+        <form class="form" id="inquiry" novalidate>
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel"></div>
+          <div class="field"><label for="f-city">City</label>
+            <select id="f-city" name="city"><option value="">Choose one</option><option>Milton</option><option>Alpharetta</option><option>Roswell</option><option>Canton</option><option>Another nearby town</option></select>
+          </div>
+          <fieldset class="field full"><legend>I'm interested in</legend>
+            <div class="pills">
+              <label><input type="checkbox" name="service" value="Remodel design"><span>Remodel design</span></label>
+              <label><input type="checkbox" name="service" value="Paint consultation"><span>Paint consultation</span></label>
+              <label><input type="checkbox" name="service" value="Ready-to-sell refresh"><span>Ready-to-sell refresh</span></label>
+            </div>
+          </fieldset>
+          <div class="field"><label for="f-when">When would you like to start?</label>
+            <select id="f-when" name="timing"><option value="">Choose one</option><option>As soon as possible</option><option>In the next 3 months</option><option>3 to 6 months</option><option>Just exploring</option></select>
+          </div>
+          <div class="field"><label for="f-how">How did you hear about me?</label><input id="f-how" name="referral"></div>
+          <div class="field full"><label for="f-msg">Tell me about your project</label><textarea id="f-msg" name="message" required></textarea></div>
+          <div class="form-foot full"><button class="btn fill" type="submit">Send inquiry</button><p class="form-status" role="status" aria-live="polite"></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot on-dark">
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <a class="wordmark" href="index.html"><b>Elizabeth Gilbert</b><span>Interiors</span></a>
+          <p class="foot-tag">Warm, classic interiors for North Atlanta homes.</p>
+        </div>
+        <div><h4>Studio</h4><ul><li><a href="#work">Portfolio</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div><h4>Serving</h4><ul><li>Milton</li><li>Alpharetta</li><li>Roswell</li><li>Canton</li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="mailto:hello@elizabethgilbertinteriors.com">Email</a></li><li><a href="tel:+16785550142">(678) 555-0142</a></li></ul></div>
+      </div>
+      <div class="foot-bot"><span>&copy; 2026 Elizabeth Gilbert Interiors</span><span>Interior design · Paint consultations · Pre-sale refreshes</span></div>
+    </div>
+  </footer>
+
+  <script src="mockup.js"></script>
+</body>
+</html>

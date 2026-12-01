@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock-up · The Milton Kitchen · Elizabeth Gilbert Interiors</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+  <p class="mock-note">Design mock-up for review: a single project page. Photos are stand-ins and the project details are samples. <a href="index.html">Back to the home page</a></p>
+
+  <header class="site-header solid" id="hdr">
+    <div class="wrap head-in">
+      <nav class="nav" aria-label="Main left">
+        <a href="index.html#work">Portfolio</a>
+        <a href="index.html#services">Services</a>
+      </nav>
+      <a class="wordmark" href="index.html"><b>Elizabeth Gilbert</b><span>Interiors</span></a>
+      <nav class="nav nav-r" aria-label="Main right">
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Book a consultation</a>
+      </nav>
+      <button class="menu-btn" aria-expanded="false" aria-controls="hdr">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap pj-head">
+      <div>
+        <a class="textlink" href="index.html#work">Portfolio</a>
+        <h1>The Milton Kitchen</h1>
+      </div>
+      <div class="facts">
+        <div><span class="label">Location</span><b>Milton, Georgia</b></div>
+        <div><span class="label">Service</span><b>Remodel design</b></div>
+        <div><span class="label">Scope</span><b>Kitchen and breakfast room</b></div>
+        <div><span class="label">Style</span><b>Warm classic</b></div>
+      </div>
+    </section>
+
+    <figure class="pj-lead"><img src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?auto=format&fit=crop&w=2400&h=1200&q=80" alt="The finished kitchen with white shaker cabinets and brass hardware"></figure>
+
+    <section class="wrap pj-story">
+      <h2>From builder oak to soft, quiet white.</h2>
+      <div class="body">
+        <p>The owners loved their home but not their 1990s kitchen: orange oak, laminate counters and a backsplash nobody chose on purpose.</p>
+        <p>We kept the footprint and changed everything you touch and see. Painted shaker cabinetry in a warm white, aged brass hardware, a handmade-look backsplash and a pair of brass sconces over the range. The result feels like it was always part of the house.</p>
+        <p>Every selection went to the contractor on a single list with sources and quantities, so nothing was guessed on site.</p>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER: drag to compare -->
+    <section class="wrap ba" aria-labelledby="ba-h">
+      <div class="sec-head"><h2 id="ba-h">Before and after</h2><span class="label">Drag to compare</span></div>
+      <div class="ba-frame" id="ba">
+        <img src="https://images.unsplash.com/photo-1556912173-46c336c7fd55?auto=format&fit=crop&w=1800&h=1350&q=80" alt="The kitchen after the remodel">
+        <img class="before" src="../images/kitchen-before.jpg" alt="The kitchen before: oak cabinets and laminate counters">
+        <span class="ba-tag l label">Before</span><span class="ba-tag r label">After</span>
+        <span class="ba-handle" aria-hidden="true"></span>
+        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </div>
+    </section>
+
+    <!-- SELECTIONS: the actual design board for this room -->
+    <section class="selections">
+      <div class="wrap">
+        <div class="sec-head"><h2>The selections</h2><span class="label">Sample list</span></div>
+        <div class="sel-grid">
+          <div class="sel"><div class="sw" style="--c:#efebe3"></div><span class="label">Cabinet paint</span><b>SW Snowbound</b><small>Satin, painted shaker doors</small></div>
+          <div class="sel"><div class="sw" style="--c:#a7865a;--img:linear-gradient(135deg,#c9a66b,#8c6a3d 55%,#b8955c)"></div><span class="label">Hardware</span><b>Aged brass</b><small>Knobs and bin pulls</small></div>
+          <div class="sel"><div class="sw" style="--c:#e9e4da;--img:repeating-linear-gradient(0deg,transparent 0 23%,#d6cfc2 23% 25%),repeating-linear-gradient(90deg,transparent 0 48%,#d6cfc2 48% 50%)"></div><span class="label">Backsplash</span><b>Handmade-look tile</b><small>Warm white, stacked</small></div>
+          <div class="sel"><div class="sw" style="--c:#c9cdb8"></div><span class="label">Island</span><b>SW Filmy Green</b><small>An accent from the front door</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap pj-pair">
+      <figure><img src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=1000&h=1333&q=80" alt="Warm pendant lights" loading="lazy"><figcaption>Lighting chosen as a family: pendants, sconces and the breakfast room fixture.</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=1500&h=1125&q=80" alt="White cabinets beside warm wood" loading="lazy"><figcaption>Warm wood keeps the white from feeling cold.</figcaption></figure>
+    </section>
+
+    <nav class="next" aria-label="More projects">
+      <a href="index.html#work"><span class="label">Previous</span><b>Canton Farmhouse</b></a>
+      <a href="index.html#work"><span class="label">Next</span><b>Alpharetta Pool Bath</b></a>
+    </nav>
+
+    <section class="quote" aria-label="Start a project" style="min-height:520px">
+      <img src="https://images.unsplash.com/photo-1600489000300-e590b381ce48?auto=format&fit=crop&w=2400&q=75" alt="" loading="lazy">
+      <blockquote class="on-dark">
+        <p>Planning a kitchen, bath or whole-home remodel?</p>
+        <footer><a class="btn" href="index.html#contact">Book a consultation</a></footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="foot on-dark">
+    <div class="wrap">
+      <div class="foot-bot" style="border:0;padding:0"><span>&copy; 2026 Elizabeth Gilbert Interiors</span><span>Milton · Alpharetta · Roswell · Canton</span></div>
+    </div>
+  </footer>
+
+  <script src="mockup.js"></script>
+</body>
+</html>
