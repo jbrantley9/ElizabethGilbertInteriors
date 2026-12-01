@@ -27,3 +27,7 @@ Photos are cropped with `object-fit: cover`, so close-enough proportions work. E
 - The phone number and email in the Contact section are made up.
 - The inquiry form only shows a thank-you message. Connect it to a form service such as Formspree or Netlify Forms so inquiries reach Elizabeth's inbox.
 - Project names and cities in the Portfolio section
+
+## Redesign mock-ups
+
+`mockups/` holds a high-end redesign mock-up (home page and a sample project page) for review. It is a separate page and does not change the live home page. Open `/mockups/` on the site to see it. It is marked `noindex` so search engines skip it.
